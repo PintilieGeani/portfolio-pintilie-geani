@@ -1,0 +1,27 @@
+header{
+    width: 100%;
+    background-color: transparent;
+    position: fixed;
+    z-index: 5;
+}
+
+nav{
+    background-color: transparent;
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 20px 50px;
+    gap: 100px;
+
+    a{
+        color: var(--neoTokio);
+        text-decoration: none;
+        font-size: 1.4vw;
+        font-family: 'Urbanist', sans-serif;
+        font-weight: 200;
+    }
+
+    a:hover{
+        text-decoration: underline;
+    }
+}

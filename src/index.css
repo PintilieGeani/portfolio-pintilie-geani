@@ -1,0 +1,117 @@
+:root{
+  --theEnd: #292A2A;
+  --vulcanized: #414445;
+  --blackGreen: #5C6263;
+  --flintShard: #8F9295;
+  --neoTokio: #BEC0C2;
+  --vampire: #5B060B;
+}
+
+
+/* RESET */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('./assets/fonts/Clash-Display/ClashDisplay-Bold.otf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('./assets/fonts/Clash-Display/ClashDisplay-Semibold.otf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('./assets/fonts/Clash-Display/ClashDisplay-Regular.otf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('./assets/fonts/Clash-Display/ClashDisplay-Extralight.otf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Urbanist';
+  src: url('./assets/fonts/Urbanist/Urbanist-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Urbanist';
+  src: url('./assets/fonts/Urbanist/Urbanist-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Jakarta';
+  src: url('./assets/fonts/Jakarta/PlusJakartaSans-Medium.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Jakarta';
+  src: url('./assets/fonts/Jakarta/PlusJakartaSans-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Jakarta';
+  src: url('./assets/fonts/Jakarta/PlusJakartaSans-ExtraBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+/* Sections */
+section{
+  padding-top: 20px;
+}
+/* Fine Sections */
+
+/* Background Color */
+.bg-neoTokio{
+  background-color: var(--neoTokio);
+}
+/* Fine Background Color */
+
+/* Titoli */
+.font-color-scuro{
+  color: var(--theEnd);
+}
+.font-color-chiaro{
+  color: var(--neoTokio);
+}
+.title{
+  font-family: 'Clash Display';
+  font-weight: 800;
+  font-size: 10rem;
+}
+
+.subtitle{
+  font-family: 'Jakarta';
+  font-weight: 200;
+  font-size: 2rem;
+}
+
+.titoli-container{
+  line-height: 0.8;
+}
+/* Fine Titoli */
