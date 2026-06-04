@@ -90,6 +90,10 @@ section{
 .bg-neoTokio{
   background-color: var(--neoTokio);
 }
+
+.bg-vulcanized{
+  background-color: var(--vulcanized);
+}
 /* Fine Background Color */
 
 /* Titoli */

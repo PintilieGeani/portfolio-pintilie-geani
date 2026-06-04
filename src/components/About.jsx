@@ -9,7 +9,7 @@ const About = () => {
                 <div className="about-foto-container body-container">
                     <div className="about-developer">
                         <div className="titoli-container">
-                            <h4 className="about-title">Developer</h4>
+                            <h4 className="about-title">Dev</h4>
                             <h5 className="about-subtitle">By Day</h5>
                         </div>
                         <div className="about-text">

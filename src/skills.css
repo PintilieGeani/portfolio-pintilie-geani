@@ -1,0 +1,79 @@
+.skills-container{
+    width: 100%;
+    padding: 0px 2%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    height: 800px;
+    margin-top: 20px;
+}
+
+.front-end-description{
+    border: 1px solid black;
+}
+
+.orbit-container{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-end-description{
+    border: 1px solid black;
+}
+
+
+
+
+.orbit {
+  position: relative;
+  height: 600px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid var(--vampire);
+  animation: spin 80s linear infinite;
+  animation-duration: var(--orbit-duration);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.inner-orbit{
+  height: 400px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid var(--vampire);
+  
+
+  position: absolute;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(calc(360deg / var(--total) * var(--i)))
+    translateX(var(--radius));
+
+     transition: transform 0.2s cubic-bezier(0.34, 1.60, 0.64, 1);
+
+
+}
+
+.iconaSVG{
+    width: 70px;
+    aspect-ratio: 1;
+    filter: grayscale(100%) contrast(90%);
+    opacity: 0.9; 
+}
+
+.iconaSVG:hover{
+    filter: grayscale(0%) contrast(100%);
+    opacity: 1;
+}
+
