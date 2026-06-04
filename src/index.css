@@ -113,5 +113,12 @@ section{
 
 .titoli-container{
   line-height: 0.8;
+  padding: 0px 2%;
 }
 /* Fine Titoli */
+
+/* Container */
+.body-container{
+  padding: 0 2%;
+}
+/* Fine Container */
