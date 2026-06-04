@@ -1,6 +1,7 @@
 import Hero from "./components/Hero"
 import AppHeader from "./components/AppHeader"
-import About from "./About"
+import About from "./components/About"
+import Skills from "./components/Skills"
 
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       <AppHeader/>
       <Hero/>
       <About/>
+      <Skills/>
     </>
   )
 }
