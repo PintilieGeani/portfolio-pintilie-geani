@@ -1,4 +1,8 @@
 import { useState, useRef } from "react"
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faStar } from '@fortawesome/free-solid-svg-icons'
+import { div } from "motion/react-client"
+import { motion, AnimatePresence } from "motion/react"
 
 const Skills = () => {
 
@@ -97,27 +101,61 @@ const Skills = () => {
     ]
 
     const iconeTotali = skillsList.length
-    const [raggioOrbita, setRaggioOrbita] = useState("300px")
+    const [raggioOrbita, setRaggioOrbita] = useState("250px")
     const [orbitDuration, setOrbitDuration] = useState("80s")
-    const timerRef = useRef(null)
+    const [selectedSkill, setSelectedSkill] = useState({})
+    const [cardVisible, setCardVisible] = useState(false)
+    const timersRef = useRef([])
 
     const handleExplosionAnimation = () => {
-        clearTimeout(timerRef.current)
+        timersRef.current.forEach(clearTimeout)
+        timersRef.current = []
 
+        const schedule = (delay, fn) => {
+            timersRef.current.push(setTimeout(fn, delay))
+        }
+
+        setCardVisible(false)
         setRaggioOrbita("200px")
-        setOrbitDuration("0.6s")
+        setOrbitDuration("2s")
 
-        timerRef.current = setTimeout(() => {
-            setRaggioOrbita("400px")
-            setOrbitDuration("60s")
-        }, 1500)
+        schedule(150, () => setOrbitDuration("1.8s"))
+        schedule(300, () => setOrbitDuration("1.4s"))
+        schedule(450, () => setOrbitDuration("1s"))
+        schedule(600, () => setOrbitDuration("0.7s"))
+        schedule(750, () => setOrbitDuration("0.45s"))
+        schedule(850, () => setOrbitDuration("0.25s"))
+
+        schedule(900, () => {
+            setRaggioOrbita("300px")
+            setOrbitDuration("80s")
+        })
+
+        schedule(900, () => {
+            setCardVisible(true)
+        })
     }
+
+    const closeExplosion = () => {
+        setRaggioOrbita("250px")
+        setOrbitDuration("80s")
+        setCardVisible(false)
+    }
+
+
+    const createRatingStars = (rating) => {
+        return Array.from(
+            { length: 5 },
+            (_, i) => i < rating ? "Skill" : "notSkill"
+        )
+    }
+
 
 
 
     return (
         <>
-            <section className="bg-vulcanized font-color-chiaro">
+            <section className="bg-vulcanized font-color-chiaro" id="skills" onClick={() => closeExplosion()}>
 
                 <div className="titoli-container">
                     <h2 className="title">Skills</h2>
@@ -125,8 +163,10 @@ const Skills = () => {
                 </div>
 
                 <div className="skills-container">
-                    <div className="front-end-description"></div>
-
+                    <div className="front-end-description">
+                        <h3>Front-end</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book</p>
+                    </div>
                     <div className="orbit-container">
 
                         <div
@@ -136,10 +176,15 @@ const Skills = () => {
 
                             {
                                 skillsList.map((skill) => (
-                                    <div 
-                                    className="icon" 
-                                    style={{ "--i": skill.id, "--radius": raggioOrbita, "--total": iconeTotali }}
-                                    onClick={() => handleExplosionAnimation()}
+                                    <div
+                                        key={skill.id}
+                                        className="icon"
+                                        style={{ "--i": skill.id, "--radius": raggioOrbita, "--total": iconeTotali }}
+                                        onClick={(e) => {
+                                            e.stopPropagation()
+                                            handleExplosionAnimation()
+                                            setSelectedSkill(skill)
+                                        }}
                                     >
                                         <img className="iconaSVG" src={skill.icona} alt={skill.nome} />
                                     </div>
@@ -149,15 +194,65 @@ const Skills = () => {
 
                         <div className="inner-orbit">
 
+
+                            <AnimatePresence>
+                                {cardVisible && (
+                                    <motion.div
+                                        className="orbit-card"
+                                        initial={{
+                                            scale: 0,
+                                            opacity: 0,
+                                        }}
+                                        animate={{
+                                            scale: 1,
+                                            opacity: 1,
+                                        }}
+                                        exit={{
+                                            scale: 0,
+                                            opacity: 0,
+                                        }}
+                                        transition={{
+                                            type: "spring",
+                                            stiffness: 100,
+                                            damping: 15,
+                                            mass: 0.9,
+                                        }}
+                                    >
+                                        <div className="orbit-card-header">
+                                            <img src={selectedSkill.icona} alt={selectedSkill.name} />
+                                            <p>{selectedSkill.nome}</p>
+                                        </div>
+                                        <div className="orbit-card-rating">
+                                            {createRatingStars(selectedSkill.levelRating).map((rating) => (
+                                                <div>
+                                                    {rating === "Skill"
+                                                        ? <FontAwesomeIcon icon={faStar} className="skilled-star" />
+                                                        : <FontAwesomeIcon icon={faStar} className="not-skilled-star" />}
+                                                </div>
+                                            ))}
+                                        </div>
+                                        <div className="orbit-card-text">
+                                            <p>{selectedSkill.descrizione}</p>
+                                        </div>
+                                    </motion.div>
+                                )}
+                            </AnimatePresence>
+
+
                         </div>
 
 
                     </div>
 
-                    <div className="back-end-description"></div>
+                    <div className="back-end-description">
+                        <h3>Back-end</h3>
+                        <p>
+                           Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+                        </p>
+                    </div>
                 </div>
 
-            </section>
+            </section >
         </>
     )
 }

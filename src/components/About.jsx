@@ -1,7 +1,7 @@
 const About = () => {
     return (
         <>
-            <section className="bg-neoTokio">
+            <section className="bg-neoTokio" id="about">
                 <div className="titoli-container">
                     <h2 className="title">About</h2>
                     <h3 className="subtitle">Meet my two sides</h3>
@@ -18,7 +18,7 @@ const About = () => {
                     </div>
                     <div className="about-boxing">
                         <div className="titoli-container">
-                            <h4 className="about-title">Boxing Coatch</h4>
+                            <h4 className="about-title">Boxing Coach</h4>
                             <h5 className="about-subtitle">By Night</h5>
                         </div>
                         <div className="about-text">
