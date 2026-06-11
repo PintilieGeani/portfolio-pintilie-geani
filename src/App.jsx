@@ -2,6 +2,7 @@ import Hero from "./components/Hero"
 import AppHeader from "./components/AppHeader"
 import About from "./components/About"
 import Skills from "./components/Skills"
+import Projects from "./components/Projects"
 import Lenis from 'lenis'
 import { useEffect } from 'react'
 
@@ -30,6 +31,7 @@ function App() {
       <Hero />
       <About />
       <Skills />
+      <Projects/>
     </>
   )
 }

@@ -98,12 +98,6 @@ section{
 /* Fine Background Color */
 
 /* Titoli */
-.font-color-scuro{
-  color: var(--theEnd);
-}
-.font-color-chiaro{
-  color: var(--neoTokio);
-}
 .title{
   font-family: 'Clash Display';
   font-weight: 800;
@@ -116,6 +110,12 @@ section{
   font-size: 2rem;
 }
 
+.font-color-scuro{
+  color: var(--theEnd);
+}
+.font-color-chiaro{
+  color: var(--neoTokio);
+}
 .titoli-container{
   line-height: 0.8;
   padding: 0px 2%;

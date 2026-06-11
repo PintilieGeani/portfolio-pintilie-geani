@@ -1,0 +1,79 @@
+.projects-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    padding: 0px 2%;
+    margin-top: 50px;
+}
+
+.reverse .projects-versions-container {
+    order: 2;
+
+    .projects-mobile-version{
+        left: 57%;
+    }
+}
+
+.reverse .projects-text {
+    order: 1;
+}
+
+.projects-versions-container {
+    position: relative;
+    margin-top: 10px;
+}
+
+.projects-desktop-version {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+
+    img {
+        width: 150%;
+        height: 150%;
+    }
+}
+
+.projects-mobile-version {
+    width: 100%;
+    position: absolute;
+    left: 60%;
+    bottom: 16%;
+
+    img {
+        width: 70%;
+    }
+}
+
+
+.projects-title-container{
+    margin-top: 5%;
+    h3{
+        font-family: 'Jakarta' ,sans-serif;
+        font-weight: 400;
+        font-size: 6cqw;
+        white-space: nowrap
+    };
+
+    h4{
+        font-family: 'Jakarta' ,sans-serif;
+        font-weight: 200;
+        font-size: 2cqw;
+        line-height: 10px
+    };
+}
+.projects-description{
+    margin-left: 8%;
+    margin-top: 10%;
+
+    p{
+        font-family: 'Urbanist', sans-serif;
+        font-size: 1.3cqw;
+    }
+}
+
+.projects-button{
+    margin-top: 10%;
+}
