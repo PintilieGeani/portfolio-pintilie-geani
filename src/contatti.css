@@ -6,3 +6,76 @@
     margin-top: 20px;
     overflow: hidden;
 }
+
+
+
+/* Componente-form-contatti */
+.form-contatti{
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    overflow: hidden;
+
+}
+
+.form-contatti-formData{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    input{
+        height: 40px;
+        padding: 5px;
+        padding-left: 30px;
+        font-family: 'Urbanist', sans-serif;
+    };
+
+    
+
+    textarea{
+        height: 80px;
+        padding: 5px;
+        padding-left: 30px;
+        font-family: 'Urbanist', sans-serif;
+    };
+
+    label{
+        font-family: 'Urbanist', sans-serif;
+        font-weight: 200;
+        font-size: 1.4rem;
+    };
+
+    p{
+        color: var(--vampire);
+        font-family: 'Urbanist', sans-serif;
+        font-weight: 600;
+    };
+}
+
+.input-wrapper{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.form-contatti-icon{
+    position: absolute;
+    font-size: 20px;
+    top: 50%;
+    left: 0;
+    transform: translate(10%, -50%);
+}
+
+.text-area-icon{
+    position: absolute;
+    font-size: 20px;
+    top: 5px;
+    left: 3px;
+}
+
+.btn-flex-start{
+        align-self: flex-start;
+}
+/* Fine Componente-form-contatti */

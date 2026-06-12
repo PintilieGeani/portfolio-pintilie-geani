@@ -1,3 +1,5 @@
+import FormContatti from "./FormContatti"
+
 const Contatti = () => {
     return (
         <>
@@ -9,8 +11,8 @@ const Contatti = () => {
                 <div className="contatti-container">
                     <div className="contatti-info">
                     </div>
-                    <div className="contatti-form bg-vulcanized font-color-chiaro">
-                        <h1>diocane</h1>
+                    <div className="contatti-form-container bg-vulcanized font-color-chiaro">
+                        <FormContatti/>
                     </div>
                 </div>
             </section>
