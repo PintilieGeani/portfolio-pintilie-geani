@@ -14,7 +14,7 @@ const FormContatti = () => {
         <>
             <form onSubmit={handleSubmit(onSubmit)} className="form-contatti">
                 {/* Full Name */}
-                <div className="form-contatti-formData">
+                <div className="form-contatti-formData ">
                     <label htmlFor="fullName">Full Name</label>
                     <div className="input-wrapper">
                         <input
@@ -49,6 +49,29 @@ const FormContatti = () => {
                     </div>
 
                     {errors.email && <p>Please enter a valid email address</p>}
+                </div>
+
+
+                <div className="form-contatti-formData">
+                    <label htmlFor="phone">Phone Number</label>
+                    <div className="input-wrapper">
+                        <input
+                            type="tel"
+                            {...register("phone",
+                                {
+                                    required: true,
+                                    pattern: {
+                                        value: /^[0-9]{6,15}$/,
+                                        message: "Please enter a valid telephone number"
+                                    }
+                                }
+                            )}
+                            placeholder="Enter your phone number"
+                        />
+                        <FontAwesomeIcon icon={faPhone} className="form-contatti-icon" />
+                    </div>
+
+                    {errors.phone && <p>Please enter a valid email address</p>}
                 </div>
 
                 {/* Message */}

@@ -12,7 +12,7 @@ nav{
     width: 100%;
     padding: 20px 50px;
     gap: 100px;
-    background-color: #292a2a7e;
+    
 
     a{
         color: var(--neoTokio);
@@ -25,4 +25,9 @@ nav{
     a:hover{
         text-decoration: underline;
     }
+}
+
+
+.scrolled{
+    background-color: #292a2a7e;
 }
