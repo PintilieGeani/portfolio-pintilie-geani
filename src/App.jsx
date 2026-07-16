@@ -6,6 +6,7 @@ import Projects from "./components/Projects"
 import Contatti from "./components/Contatti"
 import Lenis from 'lenis'
 import { useEffect } from 'react'
+import AppFooter from "./components/AppFooter"
 
 
 function App() {
@@ -34,6 +35,7 @@ function App() {
       <Skills />
       <Projects/>
       <Contatti/>
+      <AppFooter/>
     </>
   )
 }

@@ -1,0 +1,60 @@
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--neoTokio);
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16/5;
+
+    h2 {
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 800;
+        color: var(--vulcanized);
+        font-size: 15vw;
+        text-align: center;
+        transform: translateY(-3vw);
+    }
+
+    .footer-info-container {
+        display: flex;
+        gap: 10%;
+    }
+
+    .footer-img {
+        width: 30%;
+        aspect-ratio: 1;
+        position: relative;
+
+        img {
+            position: absolute;
+            height: 160%;
+            width: auto;
+            top: -70%;
+            left: -55%;
+            filter: grayscale(90%) contrast(110%);
+            z-index: 2;
+
+        }
+    }
+
+    .footer-subtitle-social {
+        transform: translateY(-5vw);
+        h3 {
+            font-family: 'Jakarta', sans-serif;
+            font-weight: 800;
+            color: black;
+            font-size: 3.5vw;
+        }
+
+        h4{
+            font-family: 'Jakarta', sans-serif;
+            font-weight: 400;
+            color: black;
+            font-size: 1.2vw;
+        }
+
+        span{
+            color: var(--vampire);
+        }
+    }
+}
